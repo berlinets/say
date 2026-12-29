@@ -1,0 +1,686 @@
+[
+  {
+    "week": 1,
+    "title": "Первые слова",
+    "goal": "Представиться и понять простой ответ",
+    "checkpoint": "Представься, поздоровайся и попроси повторить без подсказки.",
+    "lessons": [
+      {
+        "id": "01-1",
+        "title": "Звуки и приветствия",
+        "focus": "Пять гласных, h, ñ; hola, buenos días, gracias",
+        "practice": "Поздороваться и поблагодарить.",
+        "checkpoint": false
+      },
+      {
+        "id": "01-2",
+        "title": "Чтение I",
+        "focus": "c, z, g, j; ce/ci и ge/gi в Испании",
+        "practice": "Прочитай: gracias, gente, jamón, cena.",
+        "checkpoint": false
+      },
+      {
+        "id": "01-3",
+        "title": "Чтение II",
+        "focus": "r/rr, ll/y, ударение, знаки ¿? ¡!",
+        "practice": "Прочитай perro, pero, calle, Valencia.",
+        "checkpoint": false
+      },
+      {
+        "id": "01-4",
+        "title": "Знакомство",
+        "focus": "Me llamo…, ¿Cómo te llamas?, mucho gusto",
+        "practice": "Назови имя и спроси имя собеседника.",
+        "checkpoint": false
+      },
+      {
+        "id": "01-5",
+        "title": "Местоимения",
+        "focus": "yo, tú, él/ella, usted, nosotros, vosotros, ellos",
+        "practice": "Выбери обращение ты/вы в трёх ситуациях.",
+        "checkpoint": false
+      },
+      {
+        "id": "01-6",
+        "title": "Ser: кто я",
+        "focus": "soy, eres, es; soy de…, soy ucraniano",
+        "practice": "Скажи имя, страну и профессию.",
+        "checkpoint": false
+      },
+      {
+        "id": "01-7",
+        "title": "Чекпоинт 1",
+        "focus": "Повторение и устная мини-проверка",
+        "practice": "Диалог знакомства без чтения.",
+        "checkpoint": true
+      }
+    ]
+  },
+  {
+    "week": 2,
+    "title": "От простых слов к фразам",
+    "goal": "Объяснить, кто ты и откуда, обратиться за помощью",
+    "checkpoint": "Диалог из 6 реплик: имя, страна, профессия, просьба повторить.",
+    "lessons": [
+      {
+        "id": "02-1",
+        "title": "Ser: формы",
+        "focus": "somos, sois, son; отрицание no",
+        "practice": "Расскажи о себе и семье.",
+        "checkpoint": false
+      },
+      {
+        "id": "02-2",
+        "title": "Вопросительные слова",
+        "focus": "qué, quién, cómo, de dónde",
+        "practice": "Задай пять простых вопросов.",
+        "checkpoint": false
+      },
+      {
+        "id": "02-3",
+        "title": "Вежливые просьбы",
+        "focus": "por favor, perdona, disculpe",
+        "practice": "Попроси повторить и говорить медленнее.",
+        "checkpoint": false
+      },
+      {
+        "id": "02-4",
+        "title": "Числа 0–10",
+        "focus": "cero…diez",
+        "practice": "Назови пять услышанных цифр.",
+        "checkpoint": false
+      },
+      {
+        "id": "02-5",
+        "title": "Числа 11–30",
+        "focus": "once…treinta",
+        "practice": "Продиктуй короткий номер.",
+        "checkpoint": false
+      },
+      {
+        "id": "02-6",
+        "title": "Диалог знакомства",
+        "focus": "¿Hablas español?, no entiendo",
+        "practice": "Разыграй знакомство с соседом.",
+        "checkpoint": false
+      },
+      {
+        "id": "02-7",
+        "title": "Чекпоинт 2",
+        "focus": "Подведение итогов",
+        "practice": "Самостоятельно поддержи простой разговор.",
+        "checkpoint": true
+      }
+    ]
+  },
+  {
+    "week": 3,
+    "title": "Числа, даты и предметы",
+    "goal": "Понять номер, время и базовые предметы",
+    "checkpoint": "Назови дату, цену и время; опиши два предмета.",
+    "lessons": [
+      {
+        "id": "03-1",
+        "title": "Числа 31–100",
+        "focus": "десятки, y",
+        "practice": "Пойми и произнеси цену.",
+        "checkpoint": false
+      },
+      {
+        "id": "03-2",
+        "title": "Артикли",
+        "focus": "el/la/los/las, un/una",
+        "practice": "Назови предметы дома с артиклями.",
+        "checkpoint": false
+      },
+      {
+        "id": "03-3",
+        "title": "Род и число",
+        "focus": "множественное число, -o/-a и исключения",
+        "practice": "Скажи пять пар ед./мн.",
+        "checkpoint": false
+      },
+      {
+        "id": "03-4",
+        "title": "Дни и месяцы",
+        "focus": "lunes…domingo, enero…diciembre",
+        "practice": "Назови сегодняшнюю дату.",
+        "checkpoint": false
+      },
+      {
+        "id": "03-5",
+        "title": "Время",
+        "focus": "es la una, son las…, y media",
+        "practice": "Узнай часы работы.",
+        "checkpoint": false
+      },
+      {
+        "id": "03-6",
+        "title": "Прилагательные",
+        "focus": "grande, pequeño, nuevo; согласование",
+        "practice": "Опиши три предмета.",
+        "checkpoint": false
+      },
+      {
+        "id": "03-7",
+        "title": "Чекпоинт 3",
+        "focus": "Числа, предметы, дата и время",
+        "practice": "Уточни расписание и назови цену.",
+        "checkpoint": true
+      }
+    ]
+  },
+  {
+    "week": 4,
+    "title": "Состояние и местоположение",
+    "goal": "Объяснить, где предметы и как себя чувствуешь",
+    "checkpoint": "Опиши комнату и скажи, чего тебе не хватает.",
+    "lessons": [
+      {
+        "id": "04-1",
+        "title": "Tener I",
+        "focus": "tengo, tienes, tiene; возраст",
+        "practice": "Скажи возраст и что у тебя есть.",
+        "checkpoint": false
+      },
+      {
+        "id": "04-2",
+        "title": "Tener II",
+        "focus": "hambre, sed, frío, calor",
+        "practice": "Объясни состояние.",
+        "checkpoint": false
+      },
+      {
+        "id": "04-3",
+        "title": "Estar I",
+        "focus": "estoy, estás, está; ubicación",
+        "practice": "Скажи, где ты и где предметы.",
+        "checkpoint": false
+      },
+      {
+        "id": "04-4",
+        "title": "Estar II",
+        "focus": "bien, mal, cansado; эмоции",
+        "practice": "Расскажи, как себя чувствуешь.",
+        "checkpoint": false
+      },
+      {
+        "id": "04-5",
+        "title": "Hay",
+        "focus": "hay / no hay, estar vs hay",
+        "practice": "Опиши, что есть в комнате.",
+        "checkpoint": false
+      },
+      {
+        "id": "04-6",
+        "title": "Ser vs estar",
+        "focus": "качество и состояние; местоположение",
+        "practice": "Выбери глагол в шести примерах.",
+        "checkpoint": false
+      },
+      {
+        "id": "04-7",
+        "title": "Чекпоинт 4",
+        "focus": "Рассказ о себе и квартире",
+        "practice": "Две минуты простых предложений.",
+        "checkpoint": true
+      }
+    ]
+  },
+  {
+    "week": 5,
+    "title": "Повседневные действия",
+    "goal": "Рассказать о своём обычном дне",
+    "checkpoint": "Назови пять действий и когда они происходят.",
+    "lessons": [
+      {
+        "id": "05-1",
+        "title": "Глаголы на -ar",
+        "focus": "hablar, trabajar, comprar",
+        "practice": "Скажи, где работаешь и что покупаешь.",
+        "checkpoint": false
+      },
+      {
+        "id": "05-2",
+        "title": "Глаголы на -er",
+        "focus": "comer, beber, aprender",
+        "practice": "Опиши простые привычки.",
+        "checkpoint": false
+      },
+      {
+        "id": "05-3",
+        "title": "Глаголы на -ir",
+        "focus": "vivir, escribir, abrir",
+        "practice": "Скажи, где живёшь.",
+        "checkpoint": false
+      },
+      {
+        "id": "05-4",
+        "title": "Отрицания",
+        "focus": "no, nunca; простые вопросы",
+        "practice": "Спроси о привычках собеседника.",
+        "checkpoint": false
+      },
+      {
+        "id": "05-5",
+        "title": "Частотность",
+        "focus": "siempre, a veces, normalmente",
+        "practice": "Расскажи о своём расписании.",
+        "checkpoint": false
+      },
+      {
+        "id": "05-6",
+        "title": "Возвратные глаголы",
+        "focus": "levantarse, acostarse",
+        "practice": "Опиши утро и вечер.",
+        "checkpoint": false
+      },
+      {
+        "id": "05-7",
+        "title": "Чекпоинт 5",
+        "focus": "Монолог о дне",
+        "practice": "Расскажи о себе 60–90 секунд.",
+        "checkpoint": true
+      }
+    ]
+  },
+  {
+    "week": 6,
+    "title": "Семья и интересы",
+    "goal": "Рассказать о близких и увлечениях",
+    "checkpoint": "Ответь на пять вопросов о семье и предпочтениях.",
+    "lessons": [
+      {
+        "id": "06-1",
+        "title": "Семья",
+        "focus": "madre, padre, pareja, hijos",
+        "practice": "Расскажи о семье в удобных деталях.",
+        "checkpoint": false
+      },
+      {
+        "id": "06-2",
+        "title": "Притяжательные",
+        "focus": "mi, tu, su, nuestro",
+        "practice": "Скажи, кому принадлежит предмет.",
+        "checkpoint": false
+      },
+      {
+        "id": "06-3",
+        "title": "Gustar I",
+        "focus": "me gusta / me gustan",
+        "practice": "Назови три предпочтения.",
+        "checkpoint": false
+      },
+      {
+        "id": "06-4",
+        "title": "Gustar II",
+        "focus": "te gusta, le gusta; también",
+        "practice": "Спроси, что нравится другому.",
+        "checkpoint": false
+      },
+      {
+        "id": "06-5",
+        "title": "Описание людей",
+        "focus": "alto, amable, tranquilo",
+        "practice": "Опиши человека без имени.",
+        "checkpoint": false
+      },
+      {
+        "id": "06-6",
+        "title": "Хобби",
+        "focus": "leer, pasear, viajar, hacer deporte",
+        "practice": "Расскажи о любимом занятии.",
+        "checkpoint": false
+      },
+      {
+        "id": "06-7",
+        "title": "Чекпоинт 6",
+        "focus": "Самостоятельный диалог",
+        "practice": "Знакомство и разговор об интересах.",
+        "checkpoint": true
+      }
+    ]
+  },
+  {
+    "week": 7,
+    "title": "Магазин и покупки",
+    "goal": "Купить товар и уточнить цену и размер",
+    "checkpoint": "Самостоятельно разыграй покупку с ценой и вопросом.",
+    "lessons": [
+      {
+        "id": "07-1",
+        "title": "Покупки",
+        "focus": "¿Cuánto cuesta?, barato, caro",
+        "practice": "Узнай стоимость двух товаров.",
+        "checkpoint": false
+      },
+      {
+        "id": "07-2",
+        "title": "Указательные",
+        "focus": "este, esta, ese, esa",
+        "practice": "Покажи нужный товар.",
+        "checkpoint": false
+      },
+      {
+        "id": "07-3",
+        "title": "Querer",
+        "focus": "quiero, quieres, quiere",
+        "practice": "Попроси нужный товар.",
+        "checkpoint": false
+      },
+      {
+        "id": "07-4",
+        "title": "Poder",
+        "focus": "puedo, puedes, puede",
+        "practice": "Спроси о возможности или способе оплаты.",
+        "checkpoint": false
+      },
+      {
+        "id": "07-5",
+        "title": "Размеры и цвета",
+        "focus": "talla, grande, pequeño, colores",
+        "practice": "Подбери вещь по размеру и цвету.",
+        "checkpoint": false
+      },
+      {
+        "id": "07-6",
+        "title": "Оплата",
+        "focus": "tarjeta, efectivo, ticket, cambio",
+        "practice": "Уточни способ оплаты.",
+        "checkpoint": false
+      },
+      {
+        "id": "07-7",
+        "title": "Чекпоинт 7",
+        "focus": "Магазин без подсказки",
+        "practice": "Купи товар в 8–10 репликах.",
+        "checkpoint": true
+      }
+    ]
+  },
+  {
+    "week": 8,
+    "title": "Кафе и продукты",
+    "goal": "Заказать еду и уточнить состав",
+    "checkpoint": "Сделай заказ, уточни ингредиент и попроси счёт.",
+    "lessons": [
+      {
+        "id": "08-1",
+        "title": "Продукты",
+        "focus": "pan, leche, agua, fruta, carne",
+        "practice": "Составь короткий список покупок.",
+        "checkpoint": false
+      },
+      {
+        "id": "08-2",
+        "title": "Количество",
+        "focus": "un kilo, medio, un litro, una botella",
+        "practice": "Попроси нужное количество.",
+        "checkpoint": false
+      },
+      {
+        "id": "08-3",
+        "title": "Заказ",
+        "focus": "para mí, quisiera, me pone…",
+        "practice": "Закажи напиток и блюдо.",
+        "checkpoint": false
+      },
+      {
+        "id": "08-4",
+        "title": "Предпочтения",
+        "focus": "sin, con, extra; gustos",
+        "practice": "Скажи, что не хочешь в блюде.",
+        "checkpoint": false
+      },
+      {
+        "id": "08-5",
+        "title": "Меню",
+        "focus": "entrante, plato, postre, bebida",
+        "practice": "Уточни состав и цену.",
+        "checkpoint": false
+      },
+      {
+        "id": "08-6",
+        "title": "Счёт и уточнение",
+        "focus": "la cuenta, para llevar, aquí",
+        "practice": "Попроси счёт или заказ с собой.",
+        "checkpoint": false
+      },
+      {
+        "id": "08-7",
+        "title": "Чекпоинт 8",
+        "focus": "Ресторанный диалог",
+        "practice": "Сделай заказ и уточни детали.",
+        "checkpoint": true
+      }
+    ]
+  },
+  {
+    "week": 9,
+    "title": "Город и транспорт",
+    "goal": "Спросить дорогу и понять указания",
+    "checkpoint": "Спроси, как добраться, повтори маршрут своими словами.",
+    "lessons": [
+      {
+        "id": "09-1",
+        "title": "Городские места",
+        "focus": "calle, plaza, estación, farmacia",
+        "practice": "Назови пять мест в Валенсии.",
+        "checkpoint": false
+      },
+      {
+        "id": "09-2",
+        "title": "Предлоги места",
+        "focus": "cerca, lejos, al lado, delante",
+        "practice": "Опиши местоположение.",
+        "checkpoint": false
+      },
+      {
+        "id": "09-3",
+        "title": "Направления",
+        "focus": "derecha, izquierda, recto",
+        "practice": "Пойми три коротких инструкции.",
+        "checkpoint": false
+      },
+      {
+        "id": "09-4",
+        "title": "Ir",
+        "focus": "voy, vas, va, vamos",
+        "practice": "Скажи, куда идёшь.",
+        "checkpoint": false
+      },
+      {
+        "id": "09-5",
+        "title": "Транспорт",
+        "focus": "autobús, metro, billete, parada",
+        "practice": "Уточни остановку и билет.",
+        "checkpoint": false
+      },
+      {
+        "id": "09-6",
+        "title": "Ориентирование",
+        "focus": "¿Dónde está…?, ¿Cómo llego…?",
+        "practice": "Спроси дорогу в незнакомом месте.",
+        "checkpoint": false
+      },
+      {
+        "id": "09-7",
+        "title": "Чекпоинт 9",
+        "focus": "Маршрут и транспорт",
+        "practice": "Узнай путь, уточни время и повтори маршрут.",
+        "checkpoint": true
+      }
+    ]
+  },
+  {
+    "week": 10,
+    "title": "Дом и бытовые вопросы",
+    "goal": "Описать бытовую проблему и попросить помощи",
+    "checkpoint": "Сообщи о неисправности в квартире, уточни следующий шаг.",
+    "lessons": [
+      {
+        "id": "10-1",
+        "title": "Комнаты и вещи",
+        "focus": "cocina, baño, puerta, nevera",
+        "practice": "Опиши квартиру.",
+        "checkpoint": false
+      },
+      {
+        "id": "10-2",
+        "title": "Necesitar",
+        "focus": "necesito, necesitas, necesita",
+        "practice": "Объясни, чего не хватает.",
+        "checkpoint": false
+      },
+      {
+        "id": "10-3",
+        "title": "Неисправности",
+        "focus": "no funciona, ruido, fuga",
+        "practice": "Опиши проблему простыми словами.",
+        "checkpoint": false
+      },
+      {
+        "id": "10-4",
+        "title": "Обращение usted",
+        "focus": "¿Puede ayudarme?, ¿Puede venir?",
+        "practice": "Поговори с консьержем или мастером.",
+        "checkpoint": false
+      },
+      {
+        "id": "10-5",
+        "title": "Договорённость",
+        "focus": "mañana, por la mañana, a las…",
+        "practice": "Согласуй удобное время.",
+        "checkpoint": false
+      },
+      {
+        "id": "10-6",
+        "title": "Телефон I",
+        "focus": "¿Me oye?, un momento, repita",
+        "practice": "Разыграй короткий звонок.",
+        "checkpoint": false
+      },
+      {
+        "id": "10-7",
+        "title": "Чекпоинт 10",
+        "focus": "Сообщение о проблеме",
+        "practice": "Попроси помочь и договорись о времени.",
+        "checkpoint": true
+      }
+    ]
+  },
+  {
+    "week": 11,
+    "title": "Планы и договорённости",
+    "goal": "Обсудить планы на день и ближайшее время",
+    "checkpoint": "Расскажи о планах и договорись о встрече.",
+    "lessons": [
+      {
+        "id": "11-1",
+        "title": "Ir a + инфинитив",
+        "focus": "voy a comprar, vamos a ir",
+        "practice": "Назови планы на завтра.",
+        "checkpoint": false
+      },
+      {
+        "id": "11-2",
+        "title": "Quedar",
+        "focus": "¿Quedamos?, ¿A qué hora?",
+        "practice": "Предложи встречу.",
+        "checkpoint": false
+      },
+      {
+        "id": "11-3",
+        "title": "Время и период",
+        "focus": "hoy, mañana, esta tarde, el sábado",
+        "practice": "Пойми время встречи.",
+        "checkpoint": false
+      },
+      {
+        "id": "11-4",
+        "title": "Obligación",
+        "focus": "tengo que, hay que",
+        "practice": "Расскажи, что нужно сделать.",
+        "checkpoint": false
+      },
+      {
+        "id": "11-5",
+        "title": "Просьбы и реакция",
+        "focus": "vale, claro, de acuerdo, lo siento",
+        "practice": "Договорись и вежливо откажись.",
+        "checkpoint": false
+      },
+      {
+        "id": "11-6",
+        "title": "Телефон II",
+        "focus": "llamar, mensaje, cita",
+        "practice": "Запишись на условную встречу.",
+        "checkpoint": false
+      },
+      {
+        "id": "11-7",
+        "title": "Чекпоинт 11",
+        "focus": "Планы на выходные",
+        "practice": "Согласуй время, место и занятие.",
+        "checkpoint": true
+      }
+    ]
+  },
+  {
+    "week": 12,
+    "title": "Собираем всё вместе",
+    "goal": "Применять базовый испанский в нескольких знакомых ситуациях",
+    "checkpoint": "Пройди финальный диалог: знакомство, магазин, дорога и бытовая просьба.",
+    "lessons": [
+      {
+        "id": "12-1",
+        "title": "Повторение I",
+        "focus": "ser, estar, tener, hay",
+        "practice": "Составь 8 предложений о себе и доме.",
+        "checkpoint": false
+      },
+      {
+        "id": "12-2",
+        "title": "Повторение II",
+        "focus": "настоящее время, querer, poder",
+        "practice": "Ответь на вопросы о привычках.",
+        "checkpoint": false
+      },
+      {
+        "id": "12-3",
+        "title": "Аудирование",
+        "focus": "медленные короткие реплики",
+        "practice": "Пойми смысл пяти реплик без перевода.",
+        "checkpoint": false
+      },
+      {
+        "id": "12-4",
+        "title": "Диалоги I",
+        "focus": "магазин и кафе",
+        "practice": "Два ролевых диалога.",
+        "checkpoint": false
+      },
+      {
+        "id": "12-5",
+        "title": "Диалоги II",
+        "focus": "транспорт и бытовая просьба",
+        "practice": "Два ролевых диалога.",
+        "checkpoint": false
+      },
+      {
+        "id": "12-6",
+        "title": "Подготовка к оценке",
+        "focus": "слабые места и самостоятельный ответ",
+        "practice": "Повтори темы, где нужна подсказка.",
+        "checkpoint": false
+      },
+      {
+        "id": "12-7",
+        "title": "Итоговый чекпоинт",
+        "focus": "Комплексное повторение",
+        "practice": "Четыре диалога, короткий монолог и план следующего этапа.",
+        "checkpoint": true
+      }
+    ]
+  }
+]

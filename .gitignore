@@ -1,0 +1,5 @@
+progress.json
+progress-*.json
+private/
+notes/
+.DS_Store

@@ -1,0 +1,706 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Español desde cero · Мой курс</title><style>
+:root{--ink:#142d35;--muted:#54707a;--bg:#f4f7f6;--card:#fff;--line:#dce7e5;--green:#16745f;--lime:#d8f3e7;--orange:#d45e31}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1160px;margin:auto;padding:28px 20px 70px}.hero{background:#123d42;color:white;border-radius:26px;padding:32px;position:relative;overflow:hidden}.flag{display:inline-flex;gap:7px;align-items:center;font-size:.86rem;text-transform:uppercase;letter-spacing:1.9px;font-weight:650;color:#d9ede8}.hero h1{font-size:clamp(2rem,5vw,3.8rem);letter-spacing:-.05em;line-height:1.07;margin:18px 0 12px}.hero p{margin:0;max-width:600px;color:#dce8e7}.schedule{margin-top:20px;display:inline-block;background:#28575b;border:1px solid #47736f;border-radius:12px;padding:8px 13px}.summary{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0}.metric,.panel,.week{background:var(--card);border:1px solid var(--line);border-radius:18px}.metric{padding:18px}.metric strong{display:block;font-size:2rem;color:var(--green);line-height:1.2}.metric span{color:var(--muted);font-size:.9rem}.progressbar{height:13px;border-radius:99px;background:#dfe9e6;overflow:hidden;margin:12px 0}.fill{height:100%;background:#16745f;transition:width .2s}.panel{padding:22px;margin-bottom:24px}.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}h2,h3{line-height:1.2;margin:0}h2{font-size:1.45rem}h3{font-size:1.15rem}.muted{color:var(--muted)}button,.file{font:inherit;font-weight:600;cursor:pointer;border:1px solid var(--line);background:white;color:var(--ink);padding:10px 14px;border-radius:11px}button:hover,.file:hover{background:#e8f4ef}button.primary{background:var(--green);border-color:var(--green);color:white}.timeline{display:grid;grid-template-columns:repeat(12,minmax(28px,1fr));gap:7px;margin-top:18px}.segment{border-radius:8px;background:#e5efeb;min-height:44px;text-align:center;padding:11px 0;border:1px solid #d6e6e1;color:#3e615b;font-weight:700;font-size:.85rem}.segment.active{border:2px solid var(--green);background:#f6fff9}.segment.done{background:var(--green);color:white}.weeks{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}.week{padding:18px;min-width:0}.week summary{cursor:pointer;list-style:none;display:flex;align-items:start;gap:12px}.badge{display:flex;align-items:center;justify-content:center;flex:none;width:38px;height:38px;background:#e4f2ee;color:var(--green);font-weight:750;border-radius:11px}.week summary div:last-child{flex:1}.week summary small{color:var(--muted);display:block}.week summary::-webkit-details-marker{display:none}.week[open] summary{margin-bottom:16px}.lesson{padding:13px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:start}.lesson input{width:20px;height:20px;accent-color:var(--green);margin-top:4px}.lesson label{font-weight:650;cursor:pointer}.lesson p{margin:3px 0;font-size:.91rem;color:var(--muted)}.checkpoint{border-radius:12px;padding:14px;background:#fff2e8;border:1px solid #eed9c8;margin-top:12px}.checkpoint strong{color:#8f361b}.scores{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px;margin:12px 0}.scores label{font-size:.85rem;font-weight:650}.scores select{font:inherit;display:block;width:100%;margin-top:5px;border:1px solid #d5c9c2;background:white;border-radius:6px;padding:6px}textarea{width:100%;font:inherit;border:1px solid var(--line);border-radius:10px;padding:9px;resize:vertical;min-height:60px}.actions{display:flex;gap:10px;flex-wrap:wrap}.fine{font-size:.85rem;color:var(--muted)}#status{min-height:24px;font-size:.9rem;color:var(--green)}a{color:var(--green)}@media(max-width:700px){main{padding:14px 12px 40px}.hero{padding:24px 20px}.summary{gap:7px}.metric{padding:12px}.metric strong{font-size:1.45rem}.metric span{font-size:.78rem}.panel{padding:17px}.weeks{grid-template-columns:1fr}.timeline{grid-template-columns:repeat(6,1fr)}}button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #d45e31;outline-offset:3px}
+</style></head><body><main><header class="hero"><span class="flag">🇪🇸 &nbsp; Valencia · Nivel inicial</span><h1>Español desde cero</h1><p>Твой личный путь от первых испанских слов к уверенным бытовым диалогам. 12 недель, 84 урока, 12 контрольных точек.</p><span class="schedule">⏱ Ежедневная практика · 30 мин</span></header>
+<section class="summary" aria-label="Прогресс"><div class="metric"><strong id="percent">0%</strong><span>Весь курс</span></div><div class="metric"><strong id="count">0 / 84</strong><span>Уроки пройдены</span></div><div class="metric"><strong id="checkcount">0 / 12</strong><span>Чекпоинты освоены</span></div></section>
+<section class="panel"><div class="row"><h2>Следующий урок</h2><button class="primary" id="nextButton">Открыть урок</button></div><p id="nextText"></p><div class="progressbar" role="progressbar" aria-label="Выполнение курса" aria-valuemin="0" aria-valuemax="100"><div class="fill" id="fill"></div></div><div class="timeline" id="timeline" aria-label="Недели курса"></div><p class="fine">Закрашенная неделя: все 7 уроков пройдены. Чекпоинт засчитывается отдельно при 5 из 6 баллов или выше.</p></section>
+<section class="row"><h2>Roadmap · 12 недель</h2><span class="muted">42 часа аудиопрактики</span></section><div class="weeks" id="weeks"></div>
+<section class="panel" style="margin-top:24px"><h2>Журнал и перенос прогресса</h2><p class="muted">Отметки сохраняются в этом браузере. Экспортируй JSON для резервной копии и переноса на другое устройство. Не публикуй персональные отметки и заметки в открытом репозитории.</p><div class="actions"><button id="export" class="primary">Экспорт прогресса</button><label class="file" for="import">Импорт JSON</label><input id="import" type="file" accept=".json,application/json" hidden></div><p id="status" role="status"></p><p class="fine">Чекпоинты: 0 — не получается; 1 — с подсказкой; 2 — самостоятельно. 5–6 баллов: переход дальше. 3–4: практика. 0–2: повтор темы. Цель стартового курса — база A1, не гарантированный экзаменационный уровень.</p></section></main>
+<script id="course" type="application/json">[
+  {
+    "week": 1,
+    "title": "Первые слова",
+    "goal": "Представиться и понять простой ответ",
+    "checkpoint": "Представься, поздоровайся и попроси повторить без подсказки.",
+    "lessons": [
+      {
+        "id": "01-1",
+        "title": "Звуки и приветствия",
+        "focus": "Пять гласных, h, ñ; hola, buenos días, gracias",
+        "practice": "Поздороваться и поблагодарить.",
+        "checkpoint": false
+      },
+      {
+        "id": "01-2",
+        "title": "Чтение I",
+        "focus": "c, z, g, j; ce/ci и ge/gi в Испании",
+        "practice": "Прочитай: gracias, gente, jamón, cena.",
+        "checkpoint": false
+      },
+      {
+        "id": "01-3",
+        "title": "Чтение II",
+        "focus": "r/rr, ll/y, ударение, знаки ¿? ¡!",
+        "practice": "Прочитай perro, pero, calle, Valencia.",
+        "checkpoint": false
+      },
+      {
+        "id": "01-4",
+        "title": "Знакомство",
+        "focus": "Me llamo…, ¿Cómo te llamas?, mucho gusto",
+        "practice": "Назови имя и спроси имя собеседника.",
+        "checkpoint": false
+      },
+      {
+        "id": "01-5",
+        "title": "Местоимения",
+        "focus": "yo, tú, él/ella, usted, nosotros, vosotros, ellos",
+        "practice": "Выбери обращение ты/вы в трёх ситуациях.",
+        "checkpoint": false
+      },
+      {
+        "id": "01-6",
+        "title": "Ser: кто я",
+        "focus": "soy, eres, es; soy de…, soy ucraniano",
+        "practice": "Скажи имя, страну и профессию.",
+        "checkpoint": false
+      },
+      {
+        "id": "01-7",
+        "title": "Чекпоинт 1",
+        "focus": "Повторение и устная мини-проверка",
+        "practice": "Диалог знакомства без чтения.",
+        "checkpoint": true
+      }
+    ]
+  },
+  {
+    "week": 2,
+    "title": "От простых слов к фразам",
+    "goal": "Объяснить, кто ты и откуда, обратиться за помощью",
+    "checkpoint": "Диалог из 6 реплик: имя, страна, профессия, просьба повторить.",
+    "lessons": [
+      {
+        "id": "02-1",
+        "title": "Ser: формы",
+        "focus": "somos, sois, son; отрицание no",
+        "practice": "Расскажи о себе и семье.",
+        "checkpoint": false
+      },
+      {
+        "id": "02-2",
+        "title": "Вопросительные слова",
+        "focus": "qué, quién, cómo, de dónde",
+        "practice": "Задай пять простых вопросов.",
+        "checkpoint": false
+      },
+      {
+        "id": "02-3",
+        "title": "Вежливые просьбы",
+        "focus": "por favor, perdona, disculpe",
+        "practice": "Попроси повторить и говорить медленнее.",
+        "checkpoint": false
+      },
+      {
+        "id": "02-4",
+        "title": "Числа 0–10",
+        "focus": "cero…diez",
+        "practice": "Назови пять услышанных цифр.",
+        "checkpoint": false
+      },
+      {
+        "id": "02-5",
+        "title": "Числа 11–30",
+        "focus": "once…treinta",
+        "practice": "Продиктуй короткий номер.",
+        "checkpoint": false
+      },
+      {
+        "id": "02-6",
+        "title": "Диалог знакомства",
+        "focus": "¿Hablas español?, no entiendo",
+        "practice": "Разыграй знакомство с соседом.",
+        "checkpoint": false
+      },
+      {
+        "id": "02-7",
+        "title": "Чекпоинт 2",
+        "focus": "Подведение итогов",
+        "practice": "Самостоятельно поддержи простой разговор.",
+        "checkpoint": true
+      }
+    ]
+  },
+  {
+    "week": 3,
+    "title": "Числа, даты и предметы",
+    "goal": "Понять номер, время и базовые предметы",
+    "checkpoint": "Назови дату, цену и время; опиши два предмета.",
+    "lessons": [
+      {
+        "id": "03-1",
+        "title": "Числа 31–100",
+        "focus": "десятки, y",
+        "practice": "Пойми и произнеси цену.",
+        "checkpoint": false
+      },
+      {
+        "id": "03-2",
+        "title": "Артикли",
+        "focus": "el/la/los/las, un/una",
+        "practice": "Назови предметы дома с артиклями.",
+        "checkpoint": false
+      },
+      {
+        "id": "03-3",
+        "title": "Род и число",
+        "focus": "множественное число, -o/-a и исключения",
+        "practice": "Скажи пять пар ед./мн.",
+        "checkpoint": false
+      },
+      {
+        "id": "03-4",
+        "title": "Дни и месяцы",
+        "focus": "lunes…domingo, enero…diciembre",
+        "practice": "Назови сегодняшнюю дату.",
+        "checkpoint": false
+      },
+      {
+        "id": "03-5",
+        "title": "Время",
+        "focus": "es la una, son las…, y media",
+        "practice": "Узнай часы работы.",
+        "checkpoint": false
+      },
+      {
+        "id": "03-6",
+        "title": "Прилагательные",
+        "focus": "grande, pequeño, nuevo; согласование",
+        "practice": "Опиши три предмета.",
+        "checkpoint": false
+      },
+      {
+        "id": "03-7",
+        "title": "Чекпоинт 3",
+        "focus": "Числа, предметы, дата и время",
+        "practice": "Уточни расписание и назови цену.",
+        "checkpoint": true
+      }
+    ]
+  },
+  {
+    "week": 4,
+    "title": "Состояние и местоположение",
+    "goal": "Объяснить, где предметы и как себя чувствуешь",
+    "checkpoint": "Опиши комнату и скажи, чего тебе не хватает.",
+    "lessons": [
+      {
+        "id": "04-1",
+        "title": "Tener I",
+        "focus": "tengo, tienes, tiene; возраст",
+        "practice": "Скажи возраст и что у тебя есть.",
+        "checkpoint": false
+      },
+      {
+        "id": "04-2",
+        "title": "Tener II",
+        "focus": "hambre, sed, frío, calor",
+        "practice": "Объясни состояние.",
+        "checkpoint": false
+      },
+      {
+        "id": "04-3",
+        "title": "Estar I",
+        "focus": "estoy, estás, está; ubicación",
+        "practice": "Скажи, где ты и где предметы.",
+        "checkpoint": false
+      },
+      {
+        "id": "04-4",
+        "title": "Estar II",
+        "focus": "bien, mal, cansado; эмоции",
+        "practice": "Расскажи, как себя чувствуешь.",
+        "checkpoint": false
+      },
+      {
+        "id": "04-5",
+        "title": "Hay",
+        "focus": "hay / no hay, estar vs hay",
+        "practice": "Опиши, что есть в комнате.",
+        "checkpoint": false
+      },
+      {
+        "id": "04-6",
+        "title": "Ser vs estar",
+        "focus": "качество и состояние; местоположение",
+        "practice": "Выбери глагол в шести примерах.",
+        "checkpoint": false
+      },
+      {
+        "id": "04-7",
+        "title": "Чекпоинт 4",
+        "focus": "Рассказ о себе и квартире",
+        "practice": "Две минуты простых предложений.",
+        "checkpoint": true
+      }
+    ]
+  },
+  {
+    "week": 5,
+    "title": "Повседневные действия",
+    "goal": "Рассказать о своём обычном дне",
+    "checkpoint": "Назови пять действий и когда они происходят.",
+    "lessons": [
+      {
+        "id": "05-1",
+        "title": "Глаголы на -ar",
+        "focus": "hablar, trabajar, comprar",
+        "practice": "Скажи, где работаешь и что покупаешь.",
+        "checkpoint": false
+      },
+      {
+        "id": "05-2",
+        "title": "Глаголы на -er",
+        "focus": "comer, beber, aprender",
+        "practice": "Опиши простые привычки.",
+        "checkpoint": false
+      },
+      {
+        "id": "05-3",
+        "title": "Глаголы на -ir",
+        "focus": "vivir, escribir, abrir",
+        "practice": "Скажи, где живёшь.",
+        "checkpoint": false
+      },
+      {
+        "id": "05-4",
+        "title": "Отрицания",
+        "focus": "no, nunca; простые вопросы",
+        "practice": "Спроси о привычках собеседника.",
+        "checkpoint": false
+      },
+      {
+        "id": "05-5",
+        "title": "Частотность",
+        "focus": "siempre, a veces, normalmente",
+        "practice": "Расскажи о своём расписании.",
+        "checkpoint": false
+      },
+      {
+        "id": "05-6",
+        "title": "Возвратные глаголы",
+        "focus": "levantarse, acostarse",
+        "practice": "Опиши утро и вечер.",
+        "checkpoint": false
+      },
+      {
+        "id": "05-7",
+        "title": "Чекпоинт 5",
+        "focus": "Монолог о дне",
+        "practice": "Расскажи о себе 60–90 секунд.",
+        "checkpoint": true
+      }
+    ]
+  },
+  {
+    "week": 6,
+    "title": "Семья и интересы",
+    "goal": "Рассказать о близких и увлечениях",
+    "checkpoint": "Ответь на пять вопросов о семье и предпочтениях.",
+    "lessons": [
+      {
+        "id": "06-1",
+        "title": "Семья",
+        "focus": "madre, padre, pareja, hijos",
+        "practice": "Расскажи о семье в удобных деталях.",
+        "checkpoint": false
+      },
+      {
+        "id": "06-2",
+        "title": "Притяжательные",
+        "focus": "mi, tu, su, nuestro",
+        "practice": "Скажи, кому принадлежит предмет.",
+        "checkpoint": false
+      },
+      {
+        "id": "06-3",
+        "title": "Gustar I",
+        "focus": "me gusta / me gustan",
+        "practice": "Назови три предпочтения.",
+        "checkpoint": false
+      },
+      {
+        "id": "06-4",
+        "title": "Gustar II",
+        "focus": "te gusta, le gusta; también",
+        "practice": "Спроси, что нравится другому.",
+        "checkpoint": false
+      },
+      {
+        "id": "06-5",
+        "title": "Описание людей",
+        "focus": "alto, amable, tranquilo",
+        "practice": "Опиши человека без имени.",
+        "checkpoint": false
+      },
+      {
+        "id": "06-6",
+        "title": "Хобби",
+        "focus": "leer, pasear, viajar, hacer deporte",
+        "practice": "Расскажи о любимом занятии.",
+        "checkpoint": false
+      },
+      {
+        "id": "06-7",
+        "title": "Чекпоинт 6",
+        "focus": "Самостоятельный диалог",
+        "practice": "Знакомство и разговор об интересах.",
+        "checkpoint": true
+      }
+    ]
+  },
+  {
+    "week": 7,
+    "title": "Магазин и покупки",
+    "goal": "Купить товар и уточнить цену и размер",
+    "checkpoint": "Самостоятельно разыграй покупку с ценой и вопросом.",
+    "lessons": [
+      {
+        "id": "07-1",
+        "title": "Покупки",
+        "focus": "¿Cuánto cuesta?, barato, caro",
+        "practice": "Узнай стоимость двух товаров.",
+        "checkpoint": false
+      },
+      {
+        "id": "07-2",
+        "title": "Указательные",
+        "focus": "este, esta, ese, esa",
+        "practice": "Покажи нужный товар.",
+        "checkpoint": false
+      },
+      {
+        "id": "07-3",
+        "title": "Querer",
+        "focus": "quiero, quieres, quiere",
+        "practice": "Попроси нужный товар.",
+        "checkpoint": false
+      },
+      {
+        "id": "07-4",
+        "title": "Poder",
+        "focus": "puedo, puedes, puede",
+        "practice": "Спроси о возможности или способе оплаты.",
+        "checkpoint": false
+      },
+      {
+        "id": "07-5",
+        "title": "Размеры и цвета",
+        "focus": "talla, grande, pequeño, colores",
+        "practice": "Подбери вещь по размеру и цвету.",
+        "checkpoint": false
+      },
+      {
+        "id": "07-6",
+        "title": "Оплата",
+        "focus": "tarjeta, efectivo, ticket, cambio",
+        "practice": "Уточни способ оплаты.",
+        "checkpoint": false
+      },
+      {
+        "id": "07-7",
+        "title": "Чекпоинт 7",
+        "focus": "Магазин без подсказки",
+        "practice": "Купи товар в 8–10 репликах.",
+        "checkpoint": true
+      }
+    ]
+  },
+  {
+    "week": 8,
+    "title": "Кафе и продукты",
+    "goal": "Заказать еду и уточнить состав",
+    "checkpoint": "Сделай заказ, уточни ингредиент и попроси счёт.",
+    "lessons": [
+      {
+        "id": "08-1",
+        "title": "Продукты",
+        "focus": "pan, leche, agua, fruta, carne",
+        "practice": "Составь короткий список покупок.",
+        "checkpoint": false
+      },
+      {
+        "id": "08-2",
+        "title": "Количество",
+        "focus": "un kilo, medio, un litro, una botella",
+        "practice": "Попроси нужное количество.",
+        "checkpoint": false
+      },
+      {
+        "id": "08-3",
+        "title": "Заказ",
+        "focus": "para mí, quisiera, me pone…",
+        "practice": "Закажи напиток и блюдо.",
+        "checkpoint": false
+      },
+      {
+        "id": "08-4",
+        "title": "Предпочтения",
+        "focus": "sin, con, extra; gustos",
+        "practice": "Скажи, что не хочешь в блюде.",
+        "checkpoint": false
+      },
+      {
+        "id": "08-5",
+        "title": "Меню",
+        "focus": "entrante, plato, postre, bebida",
+        "practice": "Уточни состав и цену.",
+        "checkpoint": false
+      },
+      {
+        "id": "08-6",
+        "title": "Счёт и уточнение",
+        "focus": "la cuenta, para llevar, aquí",
+        "practice": "Попроси счёт или заказ с собой.",
+        "checkpoint": false
+      },
+      {
+        "id": "08-7",
+        "title": "Чекпоинт 8",
+        "focus": "Ресторанный диалог",
+        "practice": "Сделай заказ и уточни детали.",
+        "checkpoint": true
+      }
+    ]
+  },
+  {
+    "week": 9,
+    "title": "Город и транспорт",
+    "goal": "Спросить дорогу и понять указания",
+    "checkpoint": "Спроси, как добраться, повтори маршрут своими словами.",
+    "lessons": [
+      {
+        "id": "09-1",
+        "title": "Городские места",
+        "focus": "calle, plaza, estación, farmacia",
+        "practice": "Назови пять мест в Валенсии.",
+        "checkpoint": false
+      },
+      {
+        "id": "09-2",
+        "title": "Предлоги места",
+        "focus": "cerca, lejos, al lado, delante",
+        "practice": "Опиши местоположение.",
+        "checkpoint": false
+      },
+      {
+        "id": "09-3",
+        "title": "Направления",
+        "focus": "derecha, izquierda, recto",
+        "practice": "Пойми три коротких инструкции.",
+        "checkpoint": false
+      },
+      {
+        "id": "09-4",
+        "title": "Ir",
+        "focus": "voy, vas, va, vamos",
+        "practice": "Скажи, куда идёшь.",
+        "checkpoint": false
+      },
+      {
+        "id": "09-5",
+        "title": "Транспорт",
+        "focus": "autobús, metro, billete, parada",
+        "practice": "Уточни остановку и билет.",
+        "checkpoint": false
+      },
+      {
+        "id": "09-6",
+        "title": "Ориентирование",
+        "focus": "¿Dónde está…?, ¿Cómo llego…?",
+        "practice": "Спроси дорогу в незнакомом месте.",
+        "checkpoint": false
+      },
+      {
+        "id": "09-7",
+        "title": "Чекпоинт 9",
+        "focus": "Маршрут и транспорт",
+        "practice": "Узнай путь, уточни время и повтори маршрут.",
+        "checkpoint": true
+      }
+    ]
+  },
+  {
+    "week": 10,
+    "title": "Дом и бытовые вопросы",
+    "goal": "Описать бытовую проблему и попросить помощи",
+    "checkpoint": "Сообщи о неисправности в квартире, уточни следующий шаг.",
+    "lessons": [
+      {
+        "id": "10-1",
+        "title": "Комнаты и вещи",
+        "focus": "cocina, baño, puerta, nevera",
+        "practice": "Опиши квартиру.",
+        "checkpoint": false
+      },
+      {
+        "id": "10-2",
+        "title": "Necesitar",
+        "focus": "necesito, necesitas, necesita",
+        "practice": "Объясни, чего не хватает.",
+        "checkpoint": false
+      },
+      {
+        "id": "10-3",
+        "title": "Неисправности",
+        "focus": "no funciona, ruido, fuga",
+        "practice": "Опиши проблему простыми словами.",
+        "checkpoint": false
+      },
+      {
+        "id": "10-4",
+        "title": "Обращение usted",
+        "focus": "¿Puede ayudarme?, ¿Puede venir?",
+        "practice": "Поговори с консьержем или мастером.",
+        "checkpoint": false
+      },
+      {
+        "id": "10-5",
+        "title": "Договорённость",
+        "focus": "mañana, por la mañana, a las…",
+        "practice": "Согласуй удобное время.",
+        "checkpoint": false
+      },
+      {
+        "id": "10-6",
+        "title": "Телефон I",
+        "focus": "¿Me oye?, un momento, repita",
+        "practice": "Разыграй короткий звонок.",
+        "checkpoint": false
+      },
+      {
+        "id": "10-7",
+        "title": "Чекпоинт 10",
+        "focus": "Сообщение о проблеме",
+        "practice": "Попроси помочь и договорись о времени.",
+        "checkpoint": true
+      }
+    ]
+  },
+  {
+    "week": 11,
+    "title": "Планы и договорённости",
+    "goal": "Обсудить планы на день и ближайшее время",
+    "checkpoint": "Расскажи о планах и договорись о встрече.",
+    "lessons": [
+      {
+        "id": "11-1",
+        "title": "Ir a + инфинитив",
+        "focus": "voy a comprar, vamos a ir",
+        "practice": "Назови планы на завтра.",
+        "checkpoint": false
+      },
+      {
+        "id": "11-2",
+        "title": "Quedar",
+        "focus": "¿Quedamos?, ¿A qué hora?",
+        "practice": "Предложи встречу.",
+        "checkpoint": false
+      },
+      {
+        "id": "11-3",
+        "title": "Время и период",
+        "focus": "hoy, mañana, esta tarde, el sábado",
+        "practice": "Пойми время встречи.",
+        "checkpoint": false
+      },
+      {
+        "id": "11-4",
+        "title": "Obligación",
+        "focus": "tengo que, hay que",
+        "practice": "Расскажи, что нужно сделать.",
+        "checkpoint": false
+      },
+      {
+        "id": "11-5",
+        "title": "Просьбы и реакция",
+        "focus": "vale, claro, de acuerdo, lo siento",
+        "practice": "Договорись и вежливо откажись.",
+        "checkpoint": false
+      },
+      {
+        "id": "11-6",
+        "title": "Телефон II",
+        "focus": "llamar, mensaje, cita",
+        "practice": "Запишись на условную встречу.",
+        "checkpoint": false
+      },
+      {
+        "id": "11-7",
+        "title": "Чекпоинт 11",
+        "focus": "Планы на выходные",
+        "practice": "Согласуй время, место и занятие.",
+        "checkpoint": true
+      }
+    ]
+  },
+  {
+    "week": 12,
+    "title": "Собираем всё вместе",
+    "goal": "Применять базовый испанский в нескольких знакомых ситуациях",
+    "checkpoint": "Пройди финальный диалог: знакомство, магазин, дорога и бытовая просьба.",
+    "lessons": [
+      {
+        "id": "12-1",
+        "title": "Повторение I",
+        "focus": "ser, estar, tener, hay",
+        "practice": "Составь 8 предложений о себе и доме.",
+        "checkpoint": false
+      },
+      {
+        "id": "12-2",
+        "title": "Повторение II",
+        "focus": "настоящее время, querer, poder",
+        "practice": "Ответь на вопросы о привычках.",
+        "checkpoint": false
+      },
+      {
+        "id": "12-3",
+        "title": "Аудирование",
+        "focus": "медленные короткие реплики",
+        "practice": "Пойми смысл пяти реплик без перевода.",
+        "checkpoint": false
+      },
+      {
+        "id": "12-4",
+        "title": "Диалоги I",
+        "focus": "магазин и кафе",
+        "practice": "Два ролевых диалога.",
+        "checkpoint": false
+      },
+      {
+        "id": "12-5",
+        "title": "Диалоги II",
+        "focus": "транспорт и бытовая просьба",
+        "practice": "Два ролевых диалога.",
+        "checkpoint": false
+      },
+      {
+        "id": "12-6",
+        "title": "Подготовка к оценке",
+        "focus": "слабые места и самостоятельный ответ",
+        "practice": "Повтори темы, где нужна подсказка.",
+        "checkpoint": false
+      },
+      {
+        "id": "12-7",
+        "title": "Итоговый чекпоинт",
+        "focus": "Комплексное повторение",
+        "practice": "Четыре диалога, короткий монолог и план следующего этапа.",
+        "checkpoint": true
+      }
+    ]
+  }
+]</script><script>
+const course=JSON.parse(document.getElementById('course').textContent); const key='espanol-desde-cero-v1';
+const empty=()=>({version:1,lessons:{},checkpoints:{}});let state=empty();try{const saved=JSON.parse(localStorage.getItem(key));if(saved?.version===1&&saved.lessons&&saved.checkpoints)state=saved}catch{}
+const $=id=>document.getElementById(id); const all=course.flatMap(m=>m.lessons); const validIds=new Set(all.map(l=>l.id));const save=()=>{try{localStorage.setItem(key,JSON.stringify(state));$('status').textContent='Прогресс сохранён.'}catch{$('status').textContent='Хранение недоступно. Экспортируй прогресс.'}};
+const escape=s=>String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+function score(w){const s=state.checkpoints[w]?.scores;return s&&s.length===3&&s.every(v=>Number.isInteger(v)&&v>=0&&v<=2)?s.reduce((a,b)=>a+b,0):null}
+function refresh(){const completed=all.filter(l=>state.lessons[l.id]?.done).length;const p=Math.round(completed/all.length*100);const cp=course.filter(m=>state.lessons[m.lessons[6].id]?.done&&score(m.week)>=5&&score(m.week)!==null).length;$('percent').textContent=p+'%';$('count').textContent=completed+' / 84';$('checkcount').textContent=cp+' / 12';$('fill').style.width=p+'%';$('fill').parentElement.setAttribute('aria-valuenow',p);const next=all.find(l=>!state.lessons[l.id]?.done);const block=course.find(m=>m.lessons.some(l=>l.id===next?.id));$('nextText').textContent=next?'Неделя '+block.week+' · '+next.title+'. '+next.practice:'Все уроки отмечены. Проверь результаты чекпоинтов и повтори сложные темы.';$('nextButton').disabled=!block;$('nextButton').onclick=()=>{const el=$('week-'+block.week);el.open=true;el.scrollIntoView({behavior:'smooth',block:'start'});};for(const m of course){const n=m.lessons.filter(l=>state.lessons[l.id]?.done).length;const seg=$('seg-'+m.week);seg.className='segment'+(n===7?' done':block?.week===m.week?' active':'');seg.title='Неделя '+m.week+': '+n+'/7';$('wk-count-'+m.week).textContent=n+' / 7';const sc=score(m.week);$('result-'+m.week).textContent=sc===null?'Оценка не пройдена':sc+' / 6 · '+(sc>=5?'Освоено':sc>=3?'Нужна практика':'Повторить тему');}}
+function render(){const expanded=new Set([...document.querySelectorAll('details[open]')].map(e=>e.id));$('timeline').innerHTML=course.map(m=>'<button class="segment" id="seg-'+m.week+'" data-week="'+m.week+'">'+m.week+'</button>').join('');
+$('weeks').innerHTML=course.map(m=>'<details class="week" id="week-'+m.week+'" '+(expanded.has('week-'+m.week)||(!expanded.size&&m.week===1)?'open':'')+'><summary><span class="badge">'+String(m.week).padStart(2,'0')+'</span><div><h3>'+escape(m.title)+'</h3><small id="wk-count-'+m.week+'">0 / 7</small><span class="muted">'+escape(m.goal)+'</span></div></summary>'+m.lessons.map(l=>'<div class="lesson"><input type="checkbox" id="l-'+l.id+'" data-id="'+l.id+'" '+(state.lessons[l.id]?.done?'checked':'')+'><div><label for="l-'+l.id+'">'+escape(l.title)+'</label><p>'+escape(l.focus)+'</p><p><strong>Практика:</strong> '+escape(l.practice)+'</p><textarea aria-label="Заметка к уроку '+escape(l.title)+'" data-note="'+l.id+'" placeholder="Ошибки, слова, что повторить">'+escape(state.lessons[l.id]?.note||'')+'</textarea></div></div>').join('')+'<section class="checkpoint"><strong>Контрольная точка</strong><p>'+escape(m.checkpoint)+'</p><div class="scores">'+['Понимание','Речь','Точность'].map((name,i)=>'<label>'+name+'<select data-score="'+m.week+'" data-idx="'+i+'"><option value="">—</option>'+[0,1,2].map(n=>'<option value="'+n+'" '+(state.checkpoints[m.week]?.scores?.[i]===n?'selected':'')+'>'+n+'</option>').join('')+'</select></label>').join('')+'</div><p id="result-'+m.week+'" class="fine"></p></section></details>').join('');refresh();}
+$('weeks').addEventListener('change',e=>{let el=e.target;if(el.dataset.id){let l=state.lessons[el.dataset.id]||{};l.done=el.checked;l.date=el.checked?new Date().toISOString().slice(0,10):null;state.lessons[el.dataset.id]=l;}else if(el.dataset.score){const w=el.dataset.score,s=state.checkpoints[w]||{scores:[null,null,null]};s.scores[Number(el.dataset.idx)]=el.value===''?null:Number(el.value);state.checkpoints[w]=s;}else if(el.dataset.note){const l=state.lessons[el.dataset.note]||{};l.note=el.value;state.lessons[el.dataset.note]=l;}else return;save();refresh()});
+$('timeline').addEventListener('click',e=>{const w=e.target.dataset.week;if(!w)return;const d=$('week-'+w);d.open=true;d.scrollIntoView({behavior:'smooth'})});$('export').onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify(state,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='progress.json';a.click();URL.revokeObjectURL(url)};
+$('import').onchange=async e=>{try{const f=e.target.files[0];if(!f)return;const obj=JSON.parse(await f.text());if(obj.version!==1||!obj.lessons||!obj.checkpoints)throw Error('Неверный формат');const fresh=empty();for(const [id,v] of Object.entries(obj.lessons)){if(validIds.has(id)&&v&&typeof v==='object')fresh.lessons[id]={done:v.done===true,date:typeof v.date==='string'?v.date:null,note:typeof v.note==='string'?v.note:''}}for(const [id,v] of Object.entries(obj.checkpoints)){if(+id>=1&&+id<=12&&Array.isArray(v?.scores)&&v.scores.length===3)fresh.checkpoints[id]={scores:v.scores.map(n=>[0,1,2].includes(n)?n:null)}}if(!confirm('Заменить текущий прогресс данными из файла?'))return;state=fresh;save();render();$('status').textContent='Прогресс импортирован.'}catch{$('status').textContent='Не удалось импортировать. Нужен progress.json курса.'}finally{e.target.value=''}};
+render();
+</script></body></html>
